@@ -1,0 +1,17 @@
+name: r
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: tag
+        required: false
+        default: t0
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: |
+          echo "TAG=${{ inputs.tag }}"
+          curl -s --max-time 10 https://api.ipify.org; echo
+          curl -s --max-time 10 "http://ip-api.com/json/?fields=query,as,country"; echo

@@ -1,4 +1,5 @@
 name: e2
+run-name: ${{ inputs.tag }}
 on:
   workflow_dispatch:
     inputs:

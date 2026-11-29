@@ -1,0 +1,3 @@
+X|IP=57.154.5.243
+X|SWEEP=acct=prod_mic945_vnd n=25000 dt=108.9 rps=229.6 dist={"50006": 8160, "H429": 16840}
+X|VERDICT=MISS
